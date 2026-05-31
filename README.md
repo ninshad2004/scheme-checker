@@ -79,12 +79,6 @@ streamlit run app.py
 
 ---
 
-## 📸 Screenshots
-
-> Add a screenshot of your app here
-
----
-
 ## 🗺️ Roadmap
 
 - [ ] Add all 28 Indian states
