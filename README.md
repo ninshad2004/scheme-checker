@@ -100,9 +100,9 @@ streamlit run app.py
 
 **Ninshad KS** — Cybersecurity practitioner and solo entrepreneur from Kerala.
 
-- 🔗 [LinkedIn](https://linkedin.com/in/yourprofile)
-- 🐙 [GitHub](https://github.com/yourusername)
-- 🌐 [Portfolio](https://yourportfolio.com)
+- 🔗 [LinkedIn](https://linkedin.com/in/ninshad)
+- 🐙 [GitHub](https://github.com/ninshad2004)
+- 🌐 [Portfolio](https://ninshadks.netlify.app/)
 
 ---
 
